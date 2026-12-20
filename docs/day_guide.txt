@@ -1,0 +1,38 @@
+# Sam's Developer Day Guide
+
+This is a fictional sample document for a RAG experiment. Sam is a developer on the Atlas Reservation team.
+
+## 9:00 AM — Check team updates
+
+Sam reads the team channel and checks the reservation service dashboard. If a booking error alert is active, Sam tells the team and investigates before starting planned work.
+
+## 9:30 AM — Review the sprint board
+
+Sam checks assigned tickets and chooses the highest priority task. Today's task is to add a clear message when a reservation time slot is unavailable.
+
+## 10:00 AM — Build the change
+
+Sam updates the reservation response and adds a unit test for an occupied time slot. The expected message is “This time slot is no longer available.”
+
+## 12:30 PM — Lunch
+
+Sam takes a lunch break and returns at 1:15 PM.
+
+## 1:15 PM — Review pull requests
+
+Sam reviews open changes assigned by teammates. For reservation changes, Sam checks that the tests cover both available and occupied slots.
+
+## 2:30 PM — Submit the change
+
+Sam runs the project tests, opens a pull request, and includes a short summary of the behavior and test results. The team requires one approval before merging.
+
+## 4:30 PM — Write the handoff
+
+Sam updates the sprint ticket with progress, links the pull request, and records any blockers. Unfinished work is carried into the next working day.
+
+## Reference
+
+- Team: Atlas Reservation
+- Daily check-in: 9:30 AM
+- Pull request approval requirement: one reviewer
+- Main service: reservation API

@@ -1,0 +1,16 @@
+question,expected_source,expected_keywords
+Which team does Sam work on?,docs/day_guide.txt,Atlas Reservation
+What service does Sam work on?,docs/day_guide.txt,reservation API
+What does Sam check at 9:00 AM?,docs/day_guide.txt,team channel;reservation service dashboard
+What should Sam do if a booking error alert is active?,docs/day_guide.txt,tells the team;investigates
+How does Sam choose work at 9:30 AM?,docs/day_guide.txt,assigned tickets;highest priority
+What is Sam's task for today?,docs/day_guide.txt,message;reservation time slot;unavailable
+What message should appear for an occupied time slot?,docs/day_guide.txt,This time slot is no longer available
+What test does Sam add at 10:00 AM?,docs/day_guide.txt,unit test;occupied time slot
+When does Sam return from lunch?,docs/day_guide.txt,1:15 PM
+What should reservation pull request tests cover?,docs/day_guide.txt,available;occupied slots
+What does Sam include when submitting a pull request?,docs/day_guide.txt,summary;behavior;test results
+What does Sam record in the end-of-day handoff?,docs/day_guide.txt,progress;pull request;blockers
+What is Sam's annual salary?,,
+Which database does the reservation API use?,,
+Who is Sam's manager?,,
