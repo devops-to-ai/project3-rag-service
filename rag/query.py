@@ -5,6 +5,7 @@ from dataclasses import asdict, dataclass
 from rag.config import get_settings
 from rag.ollama_client import chat, embed
 from rag.store import get_collection
+from rag.tracing import observe
 
 log = logging.getLogger('rag.query')
 
@@ -23,7 +24,7 @@ class Hit:
     distance: float
     text: str
 
-
+@observe(name='retrieve')
 def retrieve(question: str) -> list[Hit]:
     s = get_settings()
     vector = embed([question], s.query_prefix)[0]
@@ -47,7 +48,7 @@ def build_messages(question: str, hits: list[Hit]) -> list[dict]:
         {'role': 'user', 'content': f'Context:\n{context}\n\nQuestion: {question}'},
     ]
 
-
+@observe(name='rag-answer')
 def answer(question: str) -> dict:
     s = get_settings()
 

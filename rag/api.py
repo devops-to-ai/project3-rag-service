@@ -10,6 +10,7 @@ from rag.logging_setup import setup_logging
 from rag.ollama_client import OllamaError, is_up
 from rag.query import answer
 from rag.store import get_collection
+from rag.tracing import flush
 
 log = logging.getLogger('rag.api')
 
@@ -20,6 +21,7 @@ async def lifespan(app: FastAPI):
     log.info('Starting with chat model %s and embedding model %s',
              get_settings().chat_model, get_settings().embed_model)
     yield
+    flush()
 
 
 app = FastAPI(title='RAG Service', version='0.1.0', lifespan=lifespan)

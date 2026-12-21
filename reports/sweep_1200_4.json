@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "chunk_size": 1200,
+    "chunk_overlap": 120,
+    "top_k": 4,
+    "max_distance": 0.6,
+    "embed_model": "nomic-embed-text",
+    "chat_model": "llama3.2:3b"
+  },
+  "questions": 15,
+  "retrieval": {
+    "hit_rate": 0.0,
+    "mrr": 0.0,
+    "pass_through_rate": 1.0,
+    "refusal_rate": 0.0,
+    "cases": [
+      {
+        "question": "Which team does Sam work on?",
+        "rank": null,
+        "best_distance": 0.29743027687072754
+      },
+      {
+        "question": "What service does Sam work on?",
+        "rank": null,
+        "best_distance": 0.2705674171447754
+      },
+      {
+        "question": "What does Sam check at 9:00 AM?",
+        "rank": null,
+        "best_distance": 0.27169930934906006
+      },
+      {
+        "question": "What should Sam do if a booking error alert is active?",
+        "rank": null,
+        "best_distance": 0.26277780532836914
+      },
+      {
+        "question": "How does Sam choose work at 9:30 AM?",
+        "rank": null,
+        "best_distance": 0.3099977970123291
+      },
+      {
+        "question": "What is Sam's task for today?",
+        "rank": null,
+        "best_distance": 0.24729514122009277
+      },
+      {
+        "question": "What message should appear for an occupied time slot?",
+        "rank": null,
+        "best_distance": 0.36561858654022217
+      },
+      {
+        "question": "What test does Sam add at 10:00 AM?",
+        "rank": null,
+        "best_distance": 0.27737653255462646
+      },
+      {
+        "question": "When does Sam return from lunch?",
+        "rank": null,
+        "best_distance": 0.3023746609687805
+      },
+      {
+        "question": "What should reservation pull request tests cover?",
+        "rank": null,
+        "best_distance": 0.26907825469970703
+      },
+      {
+        "question": "What does Sam include when submitting a pull request?",
+        "rank": null,
+        "best_distance": 0.22545015811920166
+      },
+      {
+        "question": "What does Sam record in the end-of-day handoff?",
+        "rank": null,
+        "best_distance": 0.3035895824432373
+      },
+      {
+        "question": "What is Sam's annual salary?",
+        "refused": false,
+        "best_distance": 0.38564854860305786
+      },
+      {
+        "question": "Which database does the reservation API use?",
+        "refused": false,
+        "best_distance": 0.3670722246170044
+      },
+      {
+        "question": "Who is Sam's manager?",
+        "refused": false,
+        "best_distance": 0.3153887987136841
+      }
+    ]
+  }
+}
