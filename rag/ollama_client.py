@@ -1,7 +1,7 @@
 import logging
 
 import requests
-
+from rag.tracing import observe, update_generation
 from rag.config import get_settings
 
 log = logging.getLogger(__name__)
@@ -20,7 +20,7 @@ def _post(path: str, payload: dict) -> dict:
         raise OllamaError(f'Ollama request to {url} failed: {exc}') from exc
     return response.json()
 
-
+@observe(name='embed')
 def embed(texts: list[str], prefix: str = '') -> list[list[float]]:
     data = _post(
         '/api/embed',
@@ -28,7 +28,7 @@ def embed(texts: list[str], prefix: str = '') -> list[list[float]]:
     )
     return data['embeddings']
 
-
+@observe(as_type='generation', name='ollama-chat')
 def chat(messages: list[dict]) -> str:
     s = get_settings()
     data = _post(
