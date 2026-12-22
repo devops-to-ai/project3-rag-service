@@ -1,0 +1,48 @@
+{
+  "model": "llama3.2:3b",
+  "base_url": "http://localhost:11434/v1",
+  "levels": [
+    {
+      "concurrency": 1,
+      "requests": 8,
+      "errors": 0,
+      "first_error": null,
+      "wall_s": 54.7,
+      "requests_per_s": 0.15,
+      "output_tokens_per_s": 9.4,
+      "ttft_p50_s": 0.856,
+      "ttft_p95_s": 0.886,
+      "tpot_p50_s": 0.0909,
+      "latency_p50_s": 6.609,
+      "latency_p95_s": 8.702
+    },
+    {
+      "concurrency": 2,
+      "requests": 8,
+      "errors": 0,
+      "first_error": null,
+      "wall_s": 46.01,
+      "requests_per_s": 0.17,
+      "output_tokens_per_s": 11.1,
+      "ttft_p50_s": 6.386,
+      "ttft_p95_s": 6.878,
+      "tpot_p50_s": 0.0803,
+      "latency_p50_s": 11.391,
+      "latency_p95_s": 11.939
+    },
+    {
+      "concurrency": 4,
+      "requests": 16,
+      "errors": 0,
+      "first_error": null,
+      "wall_s": 92.25,
+      "requests_per_s": 0.17,
+      "output_tokens_per_s": 11.1,
+      "ttft_p50_s": 17.435,
+      "ttft_p95_s": 20.308,
+      "tpot_p50_s": 0.0766,
+      "latency_p50_s": 22.346,
+      "latency_p95_s": 25.654
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-from rag.chunking import chunk_text
+from ..rag.chunking import chunk_text
 
 
 def test_empty_text_gives_no_chunks():
